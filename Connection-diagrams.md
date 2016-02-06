@@ -5,3 +5,6 @@ https://www.digikey.com/schemeit/#2lci - staging
 
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
+
+#### RGB indicator
+https://www.digikey.com/schemeit/#2lib
