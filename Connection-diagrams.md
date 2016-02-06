@@ -2,3 +2,6 @@
 https://www.digikey.com/schemeit/#2lc9 - stable
 
 https://www.digikey.com/schemeit/#2lci - staging
+
+#### IR sensor
+https://www.digikey.com/schemeit/#2li7
