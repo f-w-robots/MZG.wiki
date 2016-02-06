@@ -1,7 +1,7 @@
 #### ESP8266 by serial protocol
 https://www.digikey.com/schemeit/#2lc9 - stable
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12866283/844e6afc-ccda-11e5-9c3f-600067cf376a.png" width="480">
+<img src="https://cloud.githubusercontent.com/assets/995682/12866548/796fb926-cce2-11e5-8c9c-ccdf6da9bf8c.png" width="480">
 
 <a href="https://cloud.githubusercontent.com/assets/995682/12866367/947d231c-ccdc-11e5-94c9-cd4e0a8e7e4c.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866367/947d231c-ccdc-11e5-94c9-cd4e0a8e7e4c.jpg" width="180"></a>
 <a href="https://cloud.githubusercontent.com/assets/995682/12866368/947e5e3a-ccdc-11e5-8b78-212d4d90b079.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866368/947e5e3a-ccdc-11e5-8b78-212d4d90b079.jpg" width="143"></a>
@@ -9,7 +9,10 @@ https://www.digikey.com/schemeit/#2lc9 - stable
 
 https://www.digikey.com/schemeit/#2lci - staging
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12866468/458b6d06-ccdf-11e5-8753-c346b389e838.png" width="480">
+<a href="https://cloud.githubusercontent.com/assets/995682/12866603/974ee6e0-cce4-11e5-9221-40cd6409a3eb.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866603/974ee6e0-cce4-11e5-9221-40cd6409a3eb.jpg" height="120"></a>
+<a href="https://cloud.githubusercontent.com/assets/995682/12866604/97a8cc50-cce4-11e5-8667-596a3eb52bfb.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866604/97a8cc50-cce4-11e5-8667-596a3eb52bfb.jpg" height="120"></a>
+
+<img src="https://cloud.githubusercontent.com/assets/995682/12866553/9ea625f4-cce2-11e5-8dd0-4f93557a1d89.png" width="480">
 
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
