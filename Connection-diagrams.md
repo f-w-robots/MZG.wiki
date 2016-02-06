@@ -3,6 +3,10 @@ https://www.digikey.com/schemeit/#2lc9 - stable
 
 <img src="https://cloud.githubusercontent.com/assets/995682/12866283/844e6afc-ccda-11e5-9c3f-600067cf376a.png" width="480">
 
+<a href="https://cloud.githubusercontent.com/assets/995682/12866367/947d231c-ccdc-11e5-94c9-cd4e0a8e7e4c.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866367/947d231c-ccdc-11e5-94c9-cd4e0a8e7e4c.jpg" width="180"></a>
+<a href="https://cloud.githubusercontent.com/assets/995682/12866368/947e5e3a-ccdc-11e5-8b78-212d4d90b079.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866368/947e5e3a-ccdc-11e5-8b78-212d4d90b079.jpg" width="143"></a>
+<a href="https://cloud.githubusercontent.com/assets/995682/12866388/e7a7dc26-ccdc-11e5-9528-dad8c962570c.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866388/e7a7dc26-ccdc-11e5-9528-dad8c962570c.jpg" width="85"></a>
+
 https://www.digikey.com/schemeit/#2lci - staging
 
 <img src="https://cloud.githubusercontent.com/assets/995682/12866284/84511464-ccda-11e5-9ff7-91a631ad2694.png" width="480">
