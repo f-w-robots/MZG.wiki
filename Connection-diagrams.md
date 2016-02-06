@@ -16,6 +16,8 @@ https://www.digikey.com/schemeit/#2li7
 
 <img src="https://cloud.githubusercontent.com/assets/995682/12866281/8431fa66-ccda-11e5-8492-dc579dd7ea49.png" width="380">
 
+<a href="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg" width="180"></a>
+<a href="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg" width="209"></a>
 #### RGB indicator
 https://www.digikey.com/schemeit/#2lib
 
