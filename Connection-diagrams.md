@@ -9,7 +9,7 @@ https://www.digikey.com/schemeit/#2lc9 - stable
 
 https://www.digikey.com/schemeit/#2lci - staging
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12866284/84511464-ccda-11e5-9ff7-91a631ad2694.png" width="480">
+<img src="https://cloud.githubusercontent.com/assets/995682/12866468/458b6d06-ccdf-11e5-8753-c346b389e838.png" width="480">
 
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
