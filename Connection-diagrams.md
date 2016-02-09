@@ -17,14 +17,16 @@ https://www.digikey.com/schemeit/#2lci - staging
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12873083/e24a970c-cdc5-11e5-8fee-4b5dac60b118.png" width="380">
+<img src="https://cloud.githubusercontent.com/assets/995682/12916280/25822a12-cf42-11e5-871f-59f8b7b79940.png" width="380">
 
 <a href="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg" width="180"></a>
 <a href="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg" width="209"></a>
 
 https://www.digikey.com/schemeit/#2lnu
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12873082/e2491fbc-cdc5-11e5-9bb8-1dd646f0b4ea.png" width="380">
+<img src="https://cloud.githubusercontent.com/assets/995682/12916279/24dbd428-cf42-11e5-9002-ef83e6a6a0c4.png" width="380">
+
+<a href="https://cloud.githubusercontent.com/assets/995682/12916322/7d2826e0-cf42-11e5-8772-9baa3e6d6ba4.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12916322/7d2826e0-cf42-11e5-8772-9baa3e6d6ba4.jpg" width="159"></a>
 #### RGB indicator
 https://www.digikey.com/schemeit/#2lib
 
