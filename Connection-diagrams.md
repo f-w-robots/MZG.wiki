@@ -31,3 +31,8 @@ https://www.digikey.com/schemeit/#2lnu
 https://www.digikey.com/schemeit/#2lib
 
 <img src="https://cloud.githubusercontent.com/assets/995682/12866282/84320830-ccda-11e5-9b93-8099b646f824.png" width="380">
+
+#### CD4051BE
+https://www.digikey.com/schemeit/#2m3e
+
+<img src="https://cloud.githubusercontent.com/assets/995682/12916353/c41322f8-cf42-11e5-8dda-9db032779e24.png" width="680">
