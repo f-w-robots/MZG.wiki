@@ -17,7 +17,7 @@ https://www.digikey.com/schemeit/#2lci - staging
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12916280/25822a12-cf42-11e5-871f-59f8b7b79940.png" width="380">
+<img src="https://cloud.githubusercontent.com/assets/995682/13156958/3cc6f0f8-d696-11e5-8e1c-f2df203f5714.png" width="380">
 
 <a href="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866399/29e80354-ccdd-11e5-90c4-5360d7b0bfda.jpg" width="180"></a>
 <a href="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866400/2a08d340-ccdd-11e5-8344-6b840e6d07d0.jpg" width="209"></a>
@@ -30,7 +30,7 @@ https://www.digikey.com/schemeit/#2lnu
 #### RGB indicator
 https://www.digikey.com/schemeit/#2lib
 
-<img src="https://cloud.githubusercontent.com/assets/995682/12866282/84320830-ccda-11e5-9b93-8099b646f824.png" width="380">
+<img src="https://cloud.githubusercontent.com/assets/995682/13156973/5d37c52e-d696-11e5-91c3-7f8644ad70a6.png" width="380">
 
 #### CD4051BE
 https://www.digikey.com/schemeit/#2m3e
