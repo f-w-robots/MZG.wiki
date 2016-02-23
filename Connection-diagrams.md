@@ -38,5 +38,6 @@ https://www.digikey.com/schemeit/#2m3e
 <img src="https://cloud.githubusercontent.com/assets/995682/12916854/8faaeff6-cf46-11e5-92f8-2742882cf123.png" width="680">
 
 #### Total
-
-<img src="https://cloud.githubusercontent.com/assets/995682/13196016/8ba3bb50-d7d3-11e5-8ed0-ff4f45ad3854.png">
+<a href="https://cloud.githubusercontent.com/assets/995682/13262662/f9e3b494-da76-11e5-9462-f671d7c48d4b.png">
+<img src="https://cloud.githubusercontent.com/assets/995682/13262662/f9e3b494-da76-11e5-9462-f671d7c48d4b.png">
+</a>
