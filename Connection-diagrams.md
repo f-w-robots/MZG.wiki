@@ -41,3 +41,7 @@ https://www.digikey.com/schemeit/#2m3e
 <a href="https://cloud.githubusercontent.com/assets/995682/13262662/f9e3b494-da76-11e5-9462-f671d7c48d4b.png">
 <img src="https://cloud.githubusercontent.com/assets/995682/13262662/f9e3b494-da76-11e5-9462-f671d7c48d4b.png">
 </a>
+
+#### StepperBrige
+
+<img src="https://cloud.githubusercontent.com/assets/995682/13437796/1d35c2ea-dff7-11e5-994a-0713df836d05.png">
