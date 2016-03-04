@@ -9,4 +9,4 @@
 <img height="400" src="https://cloud.githubusercontent.com/assets/995682/13437796/1d35c2ea-dff7-11e5-994a-0713df836d05.png">
 
 #### Total
-<img src="https://cloud.githubusercontent.com/assets/995682/13535341/a83bdbb8-e24a-11e5-99ba-6f677df8435d.png">
+<img src="https://cloud.githubusercontent.com/assets/995682/13535527/ca30daba-e24b-11e5-8754-b4049a3b4369.png">
