@@ -30,6 +30,8 @@ https://www.digikey.com/schemeit/#2lnu
 <img src="https://cloud.githubusercontent.com/assets/995682/12916279/24dbd428-cf42-11e5-9002-ef83e6a6a0c4.png" width="380">
 
 <a href="https://cloud.githubusercontent.com/assets/995682/12916322/7d2826e0-cf42-11e5-8772-9baa3e6d6ba4.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12916322/7d2826e0-cf42-11e5-8772-9baa3e6d6ba4.jpg" width="159"></a>
+#### Line sensor
+<img src="https://cloud.githubusercontent.com/assets/995682/13535118/a1dff41c-e249-11e5-867e-cfd7488aecaf.png">
 #### RGB indicator
 https://www.digikey.com/schemeit/#2lib
 
