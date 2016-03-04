@@ -14,6 +14,9 @@ https://www.digikey.com/schemeit/#2lci - staging
 <a href="https://cloud.githubusercontent.com/assets/995682/12866603/974ee6e0-cce4-11e5-9221-40cd6409a3eb.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866603/974ee6e0-cce4-11e5-9221-40cd6409a3eb.jpg" height="120"></a>
 <a href="https://cloud.githubusercontent.com/assets/995682/12866604/97a8cc50-cce4-11e5-8667-596a3eb52bfb.jpg"><img src="https://cloud.githubusercontent.com/assets/995682/12866604/97a8cc50-cce4-11e5-8667-596a3eb52bfb.jpg" height="120"></a>
 
+new
+
+<img src="https://cloud.githubusercontent.com/assets/995682/13534671/6c77c784-e247-11e5-8c80-9a81f170cf40.png">
 #### IR sensor
 https://www.digikey.com/schemeit/#2li7
 
